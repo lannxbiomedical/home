@@ -1,2 +1,2 @@
-# lannxbiomedical.github.io
+# lannx biomedical
 Detailed introduction to LANNX
